@@ -1,0 +1,1 @@
+I'm not really sure what to write in here because this was pretty straightforward the only misstep I had during this whole process was that I had to restart because I swapped computers. I am looking forward to seeing what we do with these this semester.
