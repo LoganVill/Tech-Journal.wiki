@@ -6,4 +6,4 @@
 
 #Reflection
 
-* Using the PDU test is a fast way to check if devices can speak to each other without having to go into the command prompt of each induvial PC(useful if you have to check a lot of devices at once.
+* Using the PDU test is a fast way to check if devices can speak to each other without having to go into the command prompt of each induvial PC(useful if you have to check a lot of devices at once.)
